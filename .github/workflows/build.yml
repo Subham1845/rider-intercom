@@ -67,7 +67,7 @@ jobs:
 
   build-ios-unsigned:
     name: Build Unsigned iOS IPA
-    runs-on: macos-latest
+    runs-on: macos-15
     if: github.event_name != 'workflow_dispatch' || inputs.build_ios
     steps:
       - name: Checkout repository
